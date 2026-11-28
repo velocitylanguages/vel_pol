@@ -16504,7 +16504,28 @@
       "transliteration": "Od­kła­dam te­le­fon, ła­pię od­dech.",
       "category": "Joy",
       "generated_at": "2026-11-28T17:14:23.404023"
+    },
+    {
+      "english": "I keep at it, no matter what.",
+      "polish": "Dalej to robię, bez względu na wszystko.",
+      "transliteration": "Dalej to robie, bez wzgledu na wszystko.",
+      "category": "Perseverance",
+      "generated_at": "2026-11-28T22:41:24.377201"
+    },
+    {
+      "english": "Even if it’s messy, I continue.",
+      "polish": "Nawet jak jest bałagan, dalej jadę.",
+      "transliteration": "Nawet jak jest balagan, dalej jade.",
+      "category": "Perseverance",
+      "generated_at": "2026-11-28T22:41:24.377217"
+    },
+    {
+      "english": "I miss days, but I come back.",
+      "polish": "Zdarza mi się odpuścić, wracam.",
+      "transliteration": "Zdarza mi sie odpuscic, wracam.",
+      "category": "Perseverance",
+      "generated_at": "2026-11-28T22:41:24.377220"
     }
   ],
-  "last_updated": "2026-11-28T17:14:23.404025"
+  "last_updated": "2026-11-28T22:41:24.377222"
 }
