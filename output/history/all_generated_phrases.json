@@ -16546,7 +16546,28 @@
       "transliteration": "Nie boję się błędów, idę da-lej.",
       "category": "Growth",
       "generated_at": "2026-11-29T08:19:23.639327"
+    },
+    {
+      "english": "I miss you, seriously, all the time.",
+      "polish": "Tęsknię za tobą, naprawdę, cały czas.",
+      "transliteration": "Ten-skim za toh-bo, ra-zhen-nie, cal-yi czas.",
+      "category": "Love",
+      "generated_at": "2026-11-29T17:14:30.381600"
+    },
+    {
+      "english": "When you text, my day brightens.",
+      "polish": "Jak piszesz, mój dzień od razu jaśnieje.",
+      "transliteration": "Jak py-shesz, móy dzen od razu yashin-yeye.",
+      "category": "Love",
+      "generated_at": "2026-11-29T17:14:30.381619"
+    },
+    {
+      "english": "Come here, we’ll be okay.",
+      "polish": "Podejdź, będzie dobrze.",
+      "transliteration": "Pa-deyj, bę-dzie do-brze.",
+      "category": "Love",
+      "generated_at": "2026-11-29T17:14:30.381621"
     }
   ],
-  "last_updated": "2026-11-29T08:19:23.639329"
+  "last_updated": "2026-11-29T17:14:30.381623"
 }
