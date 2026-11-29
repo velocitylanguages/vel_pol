@@ -16567,7 +16567,28 @@
       "transliteration": "Pa-deyj, bę-dzie do-brze.",
       "category": "Love",
       "generated_at": "2026-11-29T17:14:30.381621"
+    },
+    {
+      "english": "I’m nervous, but I’ll go anyway.",
+      "polish": "Jestem zestresowany, ale i tak pójdę.",
+      "transliteration": "Jestem zestresowany, alei tak pojde",
+      "category": "Courage",
+      "generated_at": "2026-11-29T22:59:56.018648"
+    },
+    {
+      "english": "Take a breath, then act calmly.",
+      "polish": "Weź oddech, a potem działaj spokojnie.",
+      "transliteration": "Weź oddech, a potem dzejłaj spokojnie",
+      "category": "Courage",
+      "generated_at": "2026-11-29T22:59:56.018662"
+    },
+    {
+      "english": "It’s okay to be afraid.",
+      "polish": "To normalne, że mam strach.",
+      "transliteration": "To normalne, że mam strach",
+      "category": "Courage",
+      "generated_at": "2026-11-29T22:59:56.018664"
     }
   ],
-  "last_updated": "2026-11-29T17:14:30.381623"
+  "last_updated": "2026-11-29T22:59:56.018665"
 }
