@@ -16609,7 +16609,28 @@
       "transliteration": "Krok po kroku, dobrze?",
       "category": "Purpose",
       "generated_at": "2026-11-30T09:28:11.790069"
+    },
+    {
+      "english": "I’m getting better, even today.",
+      "polish": "Jest mi lepiej, nawet dziś.",
+      "transliteration": "Jest mi lëpiej, nawet dziś",
+      "category": "Confidence",
+      "generated_at": "2026-11-30T21:43:18.324353"
+    },
+    {
+      "english": "I can handle this conversation.",
+      "polish": "Dam radę w tej rozmowie.",
+      "transliteration": "Dam radę w tej rozmowie",
+      "category": "Confidence",
+      "generated_at": "2026-11-30T21:43:18.324365"
+    },
+    {
+      "english": "My Polish will come with practice.",
+      "polish": "Moje polski przyjdzie z praktyką.",
+      "transliteration": "Moje polski przyjdzie z praktëką",
+      "category": "Confidence",
+      "generated_at": "2026-11-30T21:43:18.324369"
     }
   ],
-  "last_updated": "2026-11-30T09:28:11.790071"
+  "last_updated": "2026-11-30T21:43:18.324371"
 }
