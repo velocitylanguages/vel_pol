@@ -16714,7 +16714,28 @@
       "transliteration": "Napnij brzuch, zmiękcz barki",
       "category": "Strength",
       "generated_at": "2026-12-02T14:20:16.457548"
+    },
+    {
+      "english": "I look ahead, and I keep going.",
+      "polish": "Patrzę naprzód i idę dalej.",
+      "transliteration": "Pat-że nap-rzód i idę dal-ej.",
+      "category": "Hope",
+      "generated_at": "2026-12-02T23:23:32.673736"
+    },
+    {
+      "english": "Hope shows up, even when I’m tired.",
+      "polish": "Nadzieja się znajduje, nawet gdy jestem zmęczony",
+      "transliteration": "Na-dzie-ja się znaj-du-je, na-wet gdy je-stem zme-czo-ny/a.",
+      "category": "Hope",
+      "generated_at": "2026-12-02T23:23:32.673750"
+    },
+    {
+      "english": "I try again, no big speeches.",
+      "polish": "Próbuję jeszcze raz, bez wielkich słów.",
+      "transliteration": "Pro-bu-je jesz-cze raz, bez wiel-kich słów.",
+      "category": "Hope",
+      "generated_at": "2026-12-02T23:23:32.673751"
     }
   ],
-  "last_updated": "2026-12-02T14:20:16.457550"
+  "last_updated": "2026-12-02T23:23:32.673753"
 }
