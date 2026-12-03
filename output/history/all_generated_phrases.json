@@ -16735,7 +16735,28 @@
       "transliteration": "Pro-bu-je jesz-cze raz, bez wiel-kich słów.",
       "category": "Hope",
       "generated_at": "2026-12-02T23:23:32.673751"
+    },
+    {
+      "english": "Where is the train station?",
+      "polish": "Gdzie jest dworzec?",
+      "transliteration": "",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-03T10:46:18.885777"
+    },
+    {
+      "english": "I would like a coffee, please.",
+      "polish": "Poproszę kawę.",
+      "transliteration": "",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-03T10:46:18.885789"
+    },
+    {
+      "english": "How much does this cost?",
+      "polish": "Ile to kosztuje?",
+      "transliteration": "",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-03T10:46:18.885791"
     }
   ],
-  "last_updated": "2026-12-02T23:23:32.673753"
+  "last_updated": "2026-12-03T10:46:18.885793"
 }
