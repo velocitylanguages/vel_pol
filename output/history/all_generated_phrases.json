@@ -16798,7 +16798,28 @@
       "transliteration": "Mów krótkimi zdaniami, idź dalej.",
       "category": "Motivation",
       "generated_at": "2026-12-04T01:45:32.112346"
+    },
+    {
+      "english": "Go ahead, I’ll wait a moment.",
+      "polish": "Proszę, ja poczekam chwilę.",
+      "transliteration": "Pro-sze, ja po-cze-kam chwi-lę.",
+      "category": "Kindness",
+      "generated_at": "2026-12-04T17:35:08.178992"
+    },
+    {
+      "english": "Thanks, you made it easier.",
+      "polish": "Dzięki, zrobiło to dla mnie łatwiej.",
+      "transliteration": "Dzię-ki, zro-bi-ło to dla mnie ła-twiej.",
+      "category": "Kindness",
+      "generated_at": "2026-12-04T17:35:08.179004"
+    },
+    {
+      "english": "I appreciate you, seriously.",
+      "polish": "Naprawdę ci dziękuję, doceniam to.",
+      "transliteration": "Na-praw-dę ci dzię-ku-ję, do-ce-ni-am to.",
+      "category": "Kindness",
+      "generated_at": "2026-12-04T17:35:08.179006"
     }
   ],
-  "last_updated": "2026-12-04T01:45:32.112349"
+  "last_updated": "2026-12-04T17:35:08.179008"
 }
