@@ -16924,7 +16924,28 @@
       "transliteration": "Gdzieś dalej czekają lepsze dni.",
       "category": "Hope",
       "generated_at": "2026-12-06T08:32:57.301940"
+    },
+    {
+      "english": "You make life feel less heavy.",
+      "polish": "Dzięki tobie życie lżej się niesie.",
+      "transliteration": "Dzięku-ty tobie życi-e leżej się niesie.",
+      "category": "Friendship",
+      "generated_at": "2026-12-06T17:31:13.309395"
+    },
+    {
+      "english": "I can count on you, always.",
+      "polish": "Mogę na ciebie liczyć, zawsze.",
+      "transliteration": "Mogę na ciebie liczyć, zaw-sze.",
+      "category": "Friendship",
+      "generated_at": "2026-12-06T17:31:13.309412"
+    },
+    {
+      "english": "Thanks for checking in on me.",
+      "polish": "Dzięki, że do mnie zaglądasz.",
+      "transliteration": "Dzię-ku-je, że do mnie zaglą-dasz.",
+      "category": "Friendship",
+      "generated_at": "2026-12-06T17:31:13.309414"
     }
   ],
-  "last_updated": "2026-12-06T08:32:57.301943"
+  "last_updated": "2026-12-06T17:31:13.309416"
 }
