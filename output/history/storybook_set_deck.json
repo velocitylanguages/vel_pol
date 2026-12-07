@@ -1,6 +1,5 @@
 {
   "deck": [
-    "savanna",
     "bamboo",
     "snow",
     "autumn",
@@ -10,12 +9,12 @@
     "garden"
   ],
   "recent": [
-    "cherry",
     "market",
     "beach",
     "jungle",
     "desert",
-    "cherry"
+    "cherry",
+    "savanna"
   ],
-  "updated": "2026-12-07T09:26:50.308185"
+  "updated": "2026-12-07T22:11:27.609304"
 }
