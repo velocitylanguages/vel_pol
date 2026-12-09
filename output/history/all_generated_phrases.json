@@ -17155,7 +17155,28 @@
       "transliteration": "Mój umysł może odpocząć, na razie.",
       "category": "Purpose",
       "generated_at": "2026-12-09T22:13:24.583258"
+    },
+    {
+      "english": "Hang in there, it passes.",
+      "polish": "Trzymaj się, to minie.",
+      "transliteration": "Trzhi-maj się, to mi-nie",
+      "category": "Patience",
+      "generated_at": "2026-12-09T23:45:22.496670"
+    },
+    {
+      "english": "Let it go, no need to push.",
+      "polish": "Odpuść, nie musisz cisnąć.",
+      "transliteration": "Od-puść, nie mu-sisz ci-snąć",
+      "category": "Patience",
+      "generated_at": "2026-12-09T23:45:22.496683"
+    },
+    {
+      "english": "Slowly, you’ll figure it out.",
+      "polish": "Powoli, i tak zrozumiesz.",
+      "transliteration": "Po-wol-i, i tak zro-zu-miesz",
+      "category": "Patience",
+      "generated_at": "2026-12-09T23:45:22.496685"
     }
   ],
-  "last_updated": "2026-12-09T22:13:24.583259"
+  "last_updated": "2026-12-09T23:45:22.496687"
 }
