@@ -17071,7 +17071,28 @@
       "transliteration": "Mów pro-sty-mi zda-ni-a-mi, ła-twiejsz ruszysz da-lej",
       "category": "Success",
       "generated_at": "2026-12-08T20:58:57.273858"
+    },
+    {
+      "english": "It’s fine, I’ll figure it out.",
+      "polish": "Spoko, jakoś to ogarnę.",
+      "transliteration": "Spoko, jakoś to ogarnę.",
+      "category": "Confidence",
+      "generated_at": "2026-12-09T02:18:18.577973"
+    },
+    {
+      "english": "I breathe, then I speak.",
+      "polish": "Oddycham, i mówię.",
+      "transliteration": "Oddycham, i mówię.",
+      "category": "Confidence",
+      "generated_at": "2026-12-09T02:18:18.577987"
+    },
+    {
+      "english": "I can ask again, calmly.",
+      "polish": "Mogę jeszcze raz, spokojnie zapytać.",
+      "transliteration": "Mogę jeszcze raz, spokojnie zapytać.",
+      "category": "Confidence",
+      "generated_at": "2026-12-09T02:18:18.577989"
     }
   ],
-  "last_updated": "2026-12-08T20:58:57.273860"
+  "last_updated": "2026-12-09T02:18:18.577990"
 }
