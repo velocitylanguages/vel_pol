@@ -17092,7 +17092,28 @@
       "transliteration": "Mogę jeszcze raz, spokojnie zapytać.",
       "category": "Confidence",
       "generated_at": "2026-12-09T02:18:18.577989"
+    },
+    {
+      "english": "Inhale slowly, and relax your belly.",
+      "polish": "Wdech spokojnie, rozluźnij brzuch.",
+      "transliteration": "Vdekh spokojnie, rozluznij bruch.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-09T06:04:10.323762"
+    },
+    {
+      "english": "Exhale, and let your shoulders drop.",
+      "polish": "Wydech, pozwól ramionom opaść.",
+      "transliteration": "Vydekh, pozvol ramionom opasch.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-09T06:04:10.323775"
+    },
+    {
+      "english": "Take a pause, just for a moment.",
+      "polish": "Zrób przerwę, tylko na chwilę.",
+      "transliteration": "Zrobij przerwę, tolko na chwile.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-09T06:04:10.323777"
     }
   ],
-  "last_updated": "2026-12-09T02:18:18.577990"
+  "last_updated": "2026-12-09T06:04:10.323779"
 }
