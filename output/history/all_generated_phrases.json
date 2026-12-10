@@ -17197,7 +17197,28 @@
       "transliteration": "Zwól-ni, nie spiesz się z od-po-wie-dzią.",
       "category": "Balance",
       "generated_at": "2026-12-10T06:34:05.001783"
+    },
+    {
+      "english": "I’m scared, but I’ll do it anyway.",
+      "polish": "Boje się, ale i tak to zrobię.",
+      "transliteration": "Bo-je się, alei tak to zro-bię.",
+      "category": "Courage",
+      "generated_at": "2026-12-10T15:44:22.386233"
+    },
+    {
+      "english": "Breathe in, then take the next step.",
+      "polish": "Weź oddech, i zrób kolejny krok.",
+      "transliteration": "Weź od-dech, i zrób ko-lej-ny krok.",
+      "category": "Courage",
+      "generated_at": "2026-12-10T15:44:22.386249"
+    },
+    {
+      "english": "Say it, even if your voice shakes.",
+      "polish": "Powiedz to, nawet jeśli głos drży.",
+      "transliteration": "Po-wiedz to, na-wet je-śli głos drży.",
+      "category": "Courage",
+      "generated_at": "2026-12-10T15:44:22.386252"
     }
   ],
-  "last_updated": "2026-12-10T06:34:05.001785"
+  "last_updated": "2026-12-10T15:44:22.386255"
 }
