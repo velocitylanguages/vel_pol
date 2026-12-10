@@ -17176,7 +17176,28 @@
       "transliteration": "Po-wol-i, i tak zro-zu-miesz",
       "category": "Patience",
       "generated_at": "2026-12-09T23:45:22.496685"
+    },
+    {
+      "english": "Hold on, take a breath first.",
+      "polish": "Poczekaj, najpierw weź oddech.",
+      "transliteration": "Po-cze-kaj, naj-pierw weź od-dech.",
+      "category": "Balance",
+      "generated_at": "2026-12-10T06:34:05.001768"
+    },
+    {
+      "english": "Breathe out, then think about it.",
+      "polish": "Wydychaj, a potem pomyśl.",
+      "transliteration": "Wy-dy-chaj, a po-tem po-myśl.",
+      "category": "Balance",
+      "generated_at": "2026-12-10T06:34:05.001781"
+    },
+    {
+      "english": "Slow down, don’t rush your answer.",
+      "polish": "Zwólni, nie spiesz się z odpowiedzią.",
+      "transliteration": "Zwól-ni, nie spiesz się z od-po-wie-dzią.",
+      "category": "Balance",
+      "generated_at": "2026-12-10T06:34:05.001783"
     }
   ],
-  "last_updated": "2026-12-09T23:45:22.496687"
+  "last_updated": "2026-12-10T06:34:05.001785"
 }
