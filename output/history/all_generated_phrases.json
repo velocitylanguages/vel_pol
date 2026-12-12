@@ -17323,7 +17323,28 @@
       "transliteration": "Wybieram jedną spokojną decyzję, teraz.",
       "category": "Purpose",
       "generated_at": "2026-12-12T08:36:19.535939"
+    },
+    {
+      "english": "I believe in myself today.",
+      "polish": "Dzisiaj wierzę w siebie.",
+      "transliteration": "Dziszaj wierzę w siebie.",
+      "category": "Confidence",
+      "generated_at": "2026-12-12T15:22:26.363369"
+    },
+    {
+      "english": "I’ll speak, even if it’s messy.",
+      "polish": "Powiem, choćby było trochę krucho.",
+      "transliteration": "Powiem, chociażby było trochbe krucho.",
+      "category": "Confidence",
+      "generated_at": "2026-12-12T15:22:26.363385"
+    },
+    {
+      "english": "It’s okay, I’m doing my best.",
+      "polish": "Spoko, robię, co mogę.",
+      "transliteration": "Spoko, robię, co mogę.",
+      "category": "Confidence",
+      "generated_at": "2026-12-12T15:22:26.363386"
     }
   ],
-  "last_updated": "2026-12-12T08:36:19.535941"
+  "last_updated": "2026-12-12T15:22:26.363387"
 }
