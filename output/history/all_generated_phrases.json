@@ -17281,7 +17281,28 @@
       "transliteration": "Nie czekam na motywację, działam.",
       "category": "Perseverance",
       "generated_at": "2026-12-11T16:05:12.519559"
+    },
+    {
+      "english": "No problem, take it easy.",
+      "polish": "Nie ma problemu, spokojnie.",
+      "transliteration": "Nie ma problemu, spoko- jnie.",
+      "category": "Kindness",
+      "generated_at": "2026-12-12T01:58:32.959580"
+    },
+    {
+      "english": "You’re doing better than you think.",
+      "polish": "Jesteś lepszy, niż ci się wydaje.",
+      "transliteration": "Yes-teś lep-szy, niż tsi się wy-daje.",
+      "category": "Kindness",
+      "generated_at": "2026-12-12T01:58:32.959596"
+    },
+    {
+      "english": "I’m proud of how you handled that.",
+      "polish": "Jestem z ciebie dumna za to.",
+      "transliteration": "Je-stem z cie-bie dum-na za to.",
+      "category": "Kindness",
+      "generated_at": "2026-12-12T01:58:32.959598"
     }
   ],
-  "last_updated": "2026-12-11T16:05:12.519561"
+  "last_updated": "2026-12-12T01:58:32.959600"
 }
