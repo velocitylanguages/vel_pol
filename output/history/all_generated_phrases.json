@@ -17470,7 +17470,28 @@
       "transliteration": "Nie wstydź sie, zapytaj jedno pytanie.",
       "category": "Success",
       "generated_at": "2026-12-14T15:16:41.171577"
+    },
+    {
+      "english": "Take a slow breath, let go.",
+      "polish": "Weź powolny oddech, odpuść.",
+      "transliteration": "Veź powolny oddech, odpuść.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-15T05:46:43.887385"
+    },
+    {
+      "english": "Inhale gently, exhale whatever is heavy.",
+      "polish": "Wdech łagodny, wydech, co ci ciąży.",
+      "transliteration": "Vdech łagodny, wydech, co ci ciąży.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-15T05:46:43.887396"
+    },
+    {
+      "english": "Feel your feet, settle into yourself.",
+      "polish": "Poczuj stopy, osadź się w sobie.",
+      "transliteration": "Poczuj stopy, osadź się w sobie.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-15T05:46:43.887398"
     }
   ],
-  "last_updated": "2026-12-14T15:16:41.171579"
+  "last_updated": "2026-12-15T05:46:43.887400"
 }
