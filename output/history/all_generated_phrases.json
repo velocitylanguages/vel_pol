@@ -17512,7 +17512,28 @@
       "transliteration": "Nie musisz py-tać o przerwę",
       "category": "Wisdom",
       "generated_at": "2026-12-15T13:10:59.965597"
+    },
+    {
+      "english": "Thank you for your help today.",
+      "polish": "Dziękuję ci za pomoc dzisiaj.",
+      "transliteration": "Dzięku- yeh ci za po-moc dzy-siaj",
+      "category": "Gratitude",
+      "generated_at": "2026-12-15T20:10:40.325318"
+    },
+    {
+      "english": "I’m grateful for this calm moment.",
+      "polish": "Jestem wdzięczny za tę spokojną chwilę.",
+      "transliteration": "Jestem wdzięczny za tę spo-kojną chiwilę",
+      "category": "Gratitude",
+      "generated_at": "2026-12-15T20:10:40.325334"
+    },
+    {
+      "english": "I appreciate your gentle support.",
+      "polish": "Doceniam twoje delikatne wsparcie.",
+      "transliteration": "Do-ce-niam twoje de-li-kat-ne wspar-cie",
+      "category": "Gratitude",
+      "generated_at": "2026-12-15T20:10:40.325335"
     }
   ],
-  "last_updated": "2026-12-15T13:10:59.965598"
+  "last_updated": "2026-12-15T20:10:40.325337"
 }
