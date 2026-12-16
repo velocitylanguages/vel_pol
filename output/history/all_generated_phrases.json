@@ -17617,7 +17617,28 @@
       "transliteration": "Ramiona w dół, klatka otwarta, jedziemy dalej.",
       "category": "Strength",
       "generated_at": "2026-12-16T19:12:10.004511"
+    },
+    {
+      "english": "Take it easy, you’ll handle it.",
+      "polish": "Daj spokój, dasz radę.",
+      "transliteration": "Daj spo-kój, da-sz ra-dę",
+      "category": "Patience",
+      "generated_at": "2026-12-16T23:20:51.001270"
+    },
+    {
+      "english": "Not yet, but it will happen.",
+      "polish": "Jeszcze nie, ale w końcu.",
+      "transliteration": "Jesz-cze nie, ale w koń-cu",
+      "category": "Patience",
+      "generated_at": "2026-12-16T23:20:51.001281"
+    },
+    {
+      "english": "Give it time, it’ll settle down.",
+      "polish": "Daj mu czas, samo się uspokoi.",
+      "transliteration": "Daj mu czas, sa-mo się u-spo-ko-i",
+      "category": "Patience",
+      "generated_at": "2026-12-16T23:20:51.001283"
     }
   ],
-  "last_updated": "2026-12-16T19:12:10.004513"
+  "last_updated": "2026-12-16T23:20:51.001285"
 }
