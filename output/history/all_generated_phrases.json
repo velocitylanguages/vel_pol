@@ -17659,7 +17659,28 @@
       "transliteration": "Jestem tui teraz, bez spiny.",
       "category": "Joy",
       "generated_at": "2026-12-17T06:53:08.140211"
+    },
+    {
+      "english": "Speak slowly, and keep it simple.",
+      "polish": "Mów wolniej, prosto i spokojnie.",
+      "transliteration": "Muv volneij, prostoi spokojnie",
+      "category": "Growth",
+      "generated_at": "2026-12-17T15:27:34.863389"
+    },
+    {
+      "english": "I repeat it until it feels natural.",
+      "polish": "Powtarzam, aż brzmi naturalnie.",
+      "transliteration": "Powtarzam, aż brzmi naturalnie",
+      "category": "Growth",
+      "generated_at": "2026-12-17T15:27:34.863401"
+    },
+    {
+      "english": "Pause if you need, it’s okay.",
+      "polish": "Zrób przerwę, jeśli musisz.",
+      "transliteration": "Zrob prwerwe, jesli musisz",
+      "category": "Growth",
+      "generated_at": "2026-12-17T15:27:34.863402"
     }
   ],
-  "last_updated": "2026-12-17T06:53:08.140213"
+  "last_updated": "2026-12-17T15:27:34.863404"
 }
