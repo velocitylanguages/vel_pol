@@ -17680,7 +17680,28 @@
       "transliteration": "Zrob prwerwe, jesli musisz",
       "category": "Growth",
       "generated_at": "2026-12-17T15:27:34.863402"
+    },
+    {
+      "english": "I choose calm, even if it’s hard.",
+      "polish": "Wybieram spokój, nawet jeśli jest trudno.",
+      "transliteration": "Vy-bye-ram spo-ko-y, nawet yesli jest trud-no.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-17T20:57:41.373177"
+    },
+    {
+      "english": "Take one deep breath, then continue.",
+      "polish": "Weź jeden głęboki wdech, i jedź dalej.",
+      "transliteration": "Vez jed-en głę-bo-ki wdech, i jedz da-lej.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-17T20:57:41.373191"
+    },
+    {
+      "english": "I’ll deal with it, no panic.",
+      "polish": "Dam radę, bez paniki.",
+      "transliteration": "Dam ra-de, bez pa-ni-ki.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-17T20:57:41.373193"
     }
   ],
-  "last_updated": "2026-12-17T15:27:34.863404"
+  "last_updated": "2026-12-17T20:57:41.373195"
 }
