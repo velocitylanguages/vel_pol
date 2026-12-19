@@ -17785,7 +17785,28 @@
       "transliteration": "Ro-bie ko-lej-ny krok, po-wol-i",
       "category": "Perseverance",
       "generated_at": "2026-12-19T05:56:02.717798"
+    },
+    {
+      "english": "I keep hope close, just in case.",
+      "polish": "Trzymam nadzieję blisko, na wszelki wypadek.",
+      "transliteration": "Trzymam nadzieję blisko, na wszelki wypadek.",
+      "category": "Hope",
+      "generated_at": "2026-12-19T14:46:02.097720"
+    },
+    {
+      "english": "It will work out, I hope.",
+      "polish": "Jakoś się ułoży, mam nadzieję.",
+      "transliteration": "Jakos się ułoży, mam nadzieję.",
+      "category": "Hope",
+      "generated_at": "2026-12-19T14:46:02.097732"
+    },
+    {
+      "english": "I’m scared, but I’m not done.",
+      "polish": "Boje się, ale jeszcze nie koniec.",
+      "transliteration": "Boje się, ale jeszcze nie koniec.",
+      "category": "Hope",
+      "generated_at": "2026-12-19T14:46:02.097734"
     }
   ],
-  "last_updated": "2026-12-19T05:56:02.717800"
+  "last_updated": "2026-12-19T14:46:02.097737"
 }
