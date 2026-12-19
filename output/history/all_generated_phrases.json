@@ -17764,7 +17764,28 @@
       "transliteration": "Rozumiesz mnie, nawet bez tłumaczenia.",
       "category": "Friendship",
       "generated_at": "2026-12-18T20:57:19.833891"
+    },
+    {
+      "english": "I try again, no matter what.",
+      "polish": "Próbuję znowu, bez względu na wszystko.",
+      "transliteration": "Prō-byu-ye zno-wu, bez vzglę-du na vseh-ko",
+      "category": "Perseverance",
+      "generated_at": "2026-12-19T05:56:02.717784"
+    },
+    {
+      "english": "I keep trying, even after setbacks.",
+      "polish": "Dalej próbuję, nawet po porażkach.",
+      "transliteration": "Da-ley pro-bu-ye, na-wet po po-raż-kach",
+      "category": "Perseverance",
+      "generated_at": "2026-12-19T05:56:02.717796"
+    },
+    {
+      "english": "I take the next step, slowly.",
+      "polish": "Robię kolejny krok, powoli.",
+      "transliteration": "Ro-bie ko-lej-ny krok, po-wol-i",
+      "category": "Perseverance",
+      "generated_at": "2026-12-19T05:56:02.717798"
     }
   ],
-  "last_updated": "2026-12-18T20:57:19.833893"
+  "last_updated": "2026-12-19T05:56:02.717800"
 }
