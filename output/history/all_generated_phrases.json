@@ -17953,7 +17953,28 @@
       "transliteration": "Ćwicz trochę, ale naprawdę.",
       "category": "Motivation",
       "generated_at": "2026-12-21T23:27:27.778103"
+    },
+    {
+      "english": "I can do it, one more time.",
+      "polish": "Mogę to zrobić, jeszcze raz.",
+      "transliteration": "Mogu to zrobic, jeszcze raz.",
+      "category": "Confidence",
+      "generated_at": "2026-12-22T07:18:52.139238"
+    },
+    {
+      "english": "I don’t need perfect, just clear.",
+      "polish": "Nie muszę być perfekcyjny, wystarczy jasno.",
+      "transliteration": "Nie musze byc perfekcyjny, wystarczy jasno.",
+      "category": "Confidence",
+      "generated_at": "2026-12-22T07:18:52.139255"
+    },
+    {
+      "english": "It’s okay if I forget a word.",
+      "polish": "To nic, jeśli zapomnę słówko.",
+      "transliteration": "To nic, jesli zapomne slowko.",
+      "category": "Confidence",
+      "generated_at": "2026-12-22T07:18:52.139258"
     }
   ],
-  "last_updated": "2026-12-21T23:27:27.778105"
+  "last_updated": "2026-12-22T07:18:52.139260"
 }
