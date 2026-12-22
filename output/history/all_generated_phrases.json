@@ -17974,7 +17974,28 @@
       "transliteration": "To nic, jesli zapomne slowko.",
       "category": "Confidence",
       "generated_at": "2026-12-22T07:18:52.139258"
+    },
+    {
+      "english": "Call anyway, even if you’re unsure.",
+      "polish": "Zadzwoń mimo wszystko, choć nie jesteś pewien.",
+      "transliteration": "Zadzvoń mimo wszystko, choč nie jesteś pewien",
+      "category": "Courage",
+      "generated_at": "2026-12-22T16:16:38.811688"
+    },
+    {
+      "english": "Take a deep breath, then go.",
+      "polish": "Weź głęboki oddech i jedź.",
+      "transliteration": "Weź głęboki oddech i jedź",
+      "category": "Courage",
+      "generated_at": "2026-12-22T16:16:38.811705"
+    },
+    {
+      "english": "Tell the truth, no matter what.",
+      "polish": "Powiedz prawdę, bez względu na wszystko.",
+      "transliteration": "Powiedz prawdę, bez względu na wszystko",
+      "category": "Courage",
+      "generated_at": "2026-12-22T16:16:38.811706"
     }
   ],
-  "last_updated": "2026-12-22T07:18:52.139260"
+  "last_updated": "2026-12-22T16:16:38.811708"
 }
