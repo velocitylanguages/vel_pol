@@ -18037,7 +18037,28 @@
       "transliteration": "Dalej, nawet jak yest trudno.",
       "category": "Success",
       "generated_at": "2026-12-23T06:54:01.852275"
+    },
+    {
+      "english": "Let me finish, then we talk.",
+      "polish": "Daj mi dokończyć, potem pogadamy.",
+      "transliteration": "Daj mi dokończyć, potem pogadamy",
+      "category": "Balance",
+      "generated_at": "2026-12-23T16:03:55.323817"
+    },
+    {
+      "english": "Please, slow down a bit for me.",
+      "polish": "Proszę, zwolnij trochę dla mnie.",
+      "transliteration": "Proszę, zwolnij trochë dla mnie",
+      "category": "Balance",
+      "generated_at": "2026-12-23T16:03:55.323833"
+    },
+    {
+      "english": "I hear you, but I see it differently.",
+      "polish": "Słyszę cię, ale widzę to inaczej.",
+      "transliteration": "Słyszę cię, ale widzę to inaczej",
+      "category": "Balance",
+      "generated_at": "2026-12-23T16:03:55.323835"
     }
   ],
-  "last_updated": "2026-12-23T06:54:01.852277"
+  "last_updated": "2026-12-23T16:03:55.323836"
 }
