@@ -18058,7 +18058,28 @@
       "transliteration": "Słyszę cię, ale widzę to inaczej",
       "category": "Balance",
       "generated_at": "2026-12-23T16:03:55.323835"
+    },
+    {
+      "english": "Thank you for being here with me.",
+      "polish": "Dziękuję, że jesteś tu ze mną.",
+      "transliteration": "Dzie-ku-ję, że je-steś tu ze mną.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-23T21:49:59.740577"
+    },
+    {
+      "english": "I’m grateful for your honest support.",
+      "polish": "Dziękuję za twoje szczere wsparcie.",
+      "transliteration": "Dzie-ku-ję za two-je szcze-re wspar-cie.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-23T21:49:59.740593"
+    },
+    {
+      "english": "Thanks for helping me calm down.",
+      "polish": "Dzięki, że pomogłeś mi się uspokoić.",
+      "transliteration": "Dzięki, że po-mo-głeś mi się u-spo-ko-ić.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-23T21:49:59.740595"
     }
   ],
-  "last_updated": "2026-12-23T16:03:55.323836"
+  "last_updated": "2026-12-23T21:49:59.740597"
 }
