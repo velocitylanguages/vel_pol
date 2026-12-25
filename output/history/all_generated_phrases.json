@@ -18184,7 +18184,28 @@
       "transliteration": "Ogarnę jedną rzecz, i sie uśmiecham.",
       "category": "Happiness",
       "generated_at": "2026-12-25T16:02:49.958086"
+    },
+    {
+      "english": "I’ll do it, even scared.",
+      "polish": "Zrobię to, choć się boję.",
+      "transliteration": "Zrobię to, choć się boję",
+      "category": "Courage",
+      "generated_at": "2026-12-25T21:50:17.779563"
+    },
+    {
+      "english": "I can handle this one step.",
+      "polish": "Dam radę, z tym jednym krokiem.",
+      "transliteration": "Dam radę, z tym jednym krokiem",
+      "category": "Courage",
+      "generated_at": "2026-12-25T21:50:17.779575"
+    },
+    {
+      "english": "I’ll try, and that counts.",
+      "polish": "Spróbuję, i to się liczy.",
+      "transliteration": "Spróbuję, i to się liczy",
+      "category": "Courage",
+      "generated_at": "2026-12-25T21:50:17.779576"
     }
   ],
-  "last_updated": "2026-12-25T16:02:49.958088"
+  "last_updated": "2026-12-25T21:50:17.779578"
 }
