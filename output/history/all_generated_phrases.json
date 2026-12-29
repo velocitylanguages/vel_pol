@@ -18436,7 +18436,28 @@
       "transliteration": "Nie musisz tego dźwigać sam.",
       "category": "Wisdom",
       "generated_at": "2026-12-29T16:51:38.853633"
+    },
+    {
+      "english": "Thanks for helping me out today.",
+      "polish": "Dzięki, że mi dzisiaj pomogłeś.",
+      "transliteration": "Dzin-ki, cze mi dżisiaj pomo-goesz",
+      "category": "Kindness",
+      "generated_at": "2026-12-29T22:35:24.819003"
+    },
+    {
+      "english": "No worries, we’ll manage somehow.",
+      "polish": "Spoko, jakoś sobie poradzimy.",
+      "transliteration": "Spok-o, ja-koś so-bi pora-dzi-my",
+      "category": "Kindness",
+      "generated_at": "2026-12-29T22:35:24.819015"
+    },
+    {
+      "english": "I appreciate your time and effort.",
+      "polish": "Dziękuję za twój czas i wysiłek.",
+      "transliteration": "Dzię-ku-je za twój czas i wy-siłek",
+      "category": "Kindness",
+      "generated_at": "2026-12-29T22:35:24.819017"
     }
   ],
-  "last_updated": "2026-12-29T16:51:38.853635"
+  "last_updated": "2026-12-29T22:35:24.819019"
 }
