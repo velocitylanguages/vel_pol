@@ -18541,7 +18541,28 @@
       "transliteration": "Le-piej wol-niej, nie zmusz-aj się",
       "category": "Patience",
       "generated_at": "2026-12-31T07:42:05.074035"
+    },
+    {
+      "english": "Speak slowly, nobody is judging you.",
+      "polish": "Mów wolniej, nikt cię nie ocenia.",
+      "transliteration": "Muw volniej, nikt cie nie o- ceni-a",
+      "category": "Motivation",
+      "generated_at": "2026-12-31T16:50:47.568251"
+    },
+    {
+      "english": "Try again, even if it comes out wrong.",
+      "polish": "Spróbuj jeszcze raz, nawet jak wyjdzie źle.",
+      "transliteration": "Spróbuj jesz-cze raz, nawet jak wyjdzie źle",
+      "category": "Motivation",
+      "generated_at": "2026-12-31T16:50:47.568263"
+    },
+    {
+      "english": "Listen for a beat, then repeat quietly.",
+      "polish": "Słuchaj przez chwilę, potem powtórz cicho.",
+      "transliteration": "Słuchaj przez chwilę, potem powtórz cicho",
+      "category": "Motivation",
+      "generated_at": "2026-12-31T16:50:47.568265"
     }
   ],
-  "last_updated": "2026-12-31T07:42:05.074037"
+  "last_updated": "2026-12-31T16:50:47.568268"
 }
