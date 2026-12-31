@@ -18520,7 +18520,28 @@
       "transliteration": "Wybieram odwagę, i nadzieja idzie za tym.",
       "category": "Hope",
       "generated_at": "2026-12-30T22:40:48.533900"
+    },
+    {
+      "english": "Wait a second, I’ll handle it.",
+      "polish": "Poczekaj chwilę, załatwię to.",
+      "transliteration": "Po-che-kaj chi-wil-ę, za-łat-wię to",
+      "category": "Patience",
+      "generated_at": "2026-12-31T07:42:05.074018"
+    },
+    {
+      "english": "We can do it later, no stress.",
+      "polish": "Możemy zrobić to później, bez stresu.",
+      "transliteration": "Mo-że-my zro-bić to poź-niej, bez stre-su",
+      "category": "Patience",
+      "generated_at": "2026-12-31T07:42:05.074033"
+    },
+    {
+      "english": "Take it slow, don’t force anything.",
+      "polish": "Lepiej wolniej, nie zmuszaj się.",
+      "transliteration": "Le-piej wol-niej, nie zmusz-aj się",
+      "category": "Patience",
+      "generated_at": "2026-12-31T07:42:05.074035"
     }
   ],
-  "last_updated": "2026-12-30T22:40:48.533903"
+  "last_updated": "2026-12-31T07:42:05.074037"
 }
