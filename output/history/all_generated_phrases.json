@@ -18625,7 +18625,28 @@
       "transliteration": "Piszę do kolegi, i mi lepiej.",
       "category": "Happiness",
       "generated_at": "2027-01-01T16:58:16.590682"
+    },
+    {
+      "english": "When it’s hard, I keep working.",
+      "polish": "Kiedy jest trudno, dalej pracuję.",
+      "transliteration": "Kiedy jest trudno, dal ej pracuję.",
+      "category": "Perseverance",
+      "generated_at": "2027-01-01T22:32:49.530546"
+    },
+    {
+      "english": "I mess up, but I don’t stop.",
+      "polish": "Popsuję się, ale nie odpuszczam.",
+      "transliteration": "Popsuję się, ale nie odpuszczam.",
+      "category": "Perseverance",
+      "generated_at": "2027-01-01T22:32:49.530562"
+    },
+    {
+      "english": "I’ll do it now, not later.",
+      "polish": "Zrobię to teraz, nie później.",
+      "transliteration": "Zrobię to teraz, nie później.",
+      "category": "Perseverance",
+      "generated_at": "2027-01-01T22:32:49.530564"
     }
   ],
-  "last_updated": "2027-01-01T16:58:16.590683"
+  "last_updated": "2027-01-01T22:32:49.530566"
 }
