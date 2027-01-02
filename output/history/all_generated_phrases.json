@@ -18667,7 +18667,28 @@
       "transliteration": "Jed-no zda-nie dzien-nie wy-star-czy.",
       "category": "Success",
       "generated_at": "2027-01-02T07:30:44.590096"
+    },
+    {
+      "english": "Your presence feels like home to me.",
+      "polish": "Twoja obecność czuje się jak dom.",
+      "transliteration": "Two-ya o-bec-nosc czu-e się jak dom",
+      "category": "Love",
+      "generated_at": "2027-01-02T15:54:34.230876"
+    },
+    {
+      "english": "I want you close, just now.",
+      "polish": "Chcę cię blisko, teraz.",
+      "transliteration": "Hcę cię blisko, te-raz",
+      "category": "Love",
+      "generated_at": "2027-01-02T15:54:34.230892"
+    },
+    {
+      "english": "With you, everything feels easier.",
+      "polish": "Z tobą wszystko idzie łatwiej.",
+      "transliteration": "Z to-bą wszy-stkoi-dzie łat-wiej",
+      "category": "Love",
+      "generated_at": "2027-01-02T15:54:34.230894"
     }
   ],
-  "last_updated": "2027-01-02T07:30:44.590098"
+  "last_updated": "2027-01-02T15:54:34.230896"
 }
