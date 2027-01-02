@@ -18646,7 +18646,28 @@
       "transliteration": "Zrobię to teraz, nie później.",
       "category": "Perseverance",
       "generated_at": "2027-01-01T22:32:49.530564"
+    },
+    {
+      "english": "You’ve got time, take it slowly.",
+      "polish": "Masz czas, zwolnij trochę.",
+      "transliteration": "Ma-sz czas, zwo-liń tro-chę.",
+      "category": "Success",
+      "generated_at": "2027-01-02T07:30:44.590082"
+    },
+    {
+      "english": "Try again, even if it’s messy.",
+      "polish": "Spróbuj jeszcze raz, nawet jak wyjdzie krzywo.",
+      "transliteration": "Spró-buj jesz-cze raz, na-wet jak wyj-dzie krzy-wo.",
+      "category": "Success",
+      "generated_at": "2027-01-02T07:30:44.590095"
+    },
+    {
+      "english": "One sentence a day is enough.",
+      "polish": "Jedno zdanie dziennie wystarczy.",
+      "transliteration": "Jed-no zda-nie dzien-nie wy-star-czy.",
+      "category": "Success",
+      "generated_at": "2027-01-02T07:30:44.590096"
     }
   ],
-  "last_updated": "2027-01-01T22:32:49.530566"
+  "last_updated": "2027-01-02T07:30:44.590098"
 }
